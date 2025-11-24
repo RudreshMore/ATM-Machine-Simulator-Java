@@ -1,7 +1,6 @@
 ATM Machine Simulator (Java Console Application)
 
 A simple and beginner-friendly ATM Machine Simulator built using Core Java, featuring:
-
 ✔ PIN verification
 ✔ Check balance
 ✔ Deposit money
@@ -12,35 +11,25 @@ A simple and beginner-friendly ATM Machine Simulator built using Core Java, feat
 
 📌 Features
 🔐 1. PIN Verification
-
 User cannot access ATM without correct PIN.
 
 💰 2. Check Balance
-
 Shows the current available balance.
 
 ➕ 3. Deposit Money
-
 Adds amount to the account balance.
 
 ➖ 4. Withdraw Money
-
 Withdraws amount if sufficient balance is available.
 
 🔄 5. Change PIN
-
 User can update the PIN with security.
 
 🛠️ Technologies Used
-
 Java 8+
-
 OOP Concepts
-
 Methods
-
 Switch Cases
-
 Scanner (Input handling)
 
 📂 Project Structure
@@ -66,6 +55,7 @@ javac ATM.java ATMApp.java
 java ATMApp
 
 📸 Output Demo
+
 Enter your PIN: 1234
 
 ===== ATM Menu =====
@@ -86,4 +76,3 @@ File storage for persistent data
 
 Add interest calculator
 
-GUI using Swing/JavaFX
